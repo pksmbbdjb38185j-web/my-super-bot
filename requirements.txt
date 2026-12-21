@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+google-genai
+edge-tts
+Pillow
+flask
+feedparser
